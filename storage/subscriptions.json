@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "Pedro",
+        "email": "pedro123@gmail.com",
+        "plan": "Basic",
+        "total": 11.5
+    },
+    {
+        "id": 3,
+        "nombre": "Mauriz",
+        "email": "mau58@gmail.com",
+        "plan": "Gold",
+        "total": 23.0
+    },
+    {
+        "id": 4,
+        "nombre": "Kevin",
+        "email": "kevo@gmail.com",
+        "plan": "Basic",
+        "total": 11.5
+    }
+]
